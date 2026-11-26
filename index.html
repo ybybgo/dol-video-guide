@@ -1,10 +1,10 @@
 <!doctype html>
 <html lang="ko"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="description" content="Claude Code·GPT Astra 같은 AI 에이전트에게 돌 성장영상을 맡기는 4줄 요청문, 주차 계산기, 상영 전 점검표.">
+<meta name="description" content="Claude Code·ChatGPT Work 모드 같은 AI 에이전트에게 돌 성장영상을 맡기는 4줄 요청문과 상영 전 점검표.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="AI로 만드는 돌 성장영상 가이드">
-<meta property="og:description" content="초안은 AI, 마감은 엄빠. 4줄 요청문 + 주차 계산기 + 상영 전 점검표">
+<meta property="og:description" content="초안은 AI, 마감은 엄빠. 4줄 요청문 + 상영 전 점검표">
 <meta property="og:url" content="https://ybybgo.github.io/dol-video-guide/">
 <meta property="og:image" content="https://ybybgo.github.io/dol-video-guide/og.png">
 <meta property="og:image:width" content="1200">
@@ -52,7 +52,7 @@ ul,ol{padding-left:22px;margin:6px 0}
 <header>
   <p class="by">동글마미 @youbean.ko</p>
   <h1>AI로 만드는 돌 성장영상</h1>
-  <p>Claude Code나 GPT Astra 같은 AI 에이전트에게 <b>한 번 요청하고, 편집 전에 한 번만 확인</b>하면 돼요.</p>
+  <p>Claude Code나 ChatGPT Work 모드 같은 AI 에이전트에게 <b>한 번 요청하고, 편집 전에 한 번만 확인</b>하면 돼요.</p>
   <p>챗봇은 방법을 알려주고, 에이전트는 내 컴퓨터에서 영상을 찾아 편집까지 해요.</p>
   <div class="timeline" aria-label="요청, AI가 장면과 자막 고름, 확인, AI가 편집">
     <div class="track"><span class="me">요청</span><span class="ai">장면·자막</span><span class="me">확인</span><span class="ai">편집</span></div>
@@ -73,23 +73,18 @@ ul,ol{padding-left:22px;margin:6px 0}
 </section>
 
 <section>
-  <h2>AI 에이전트 켜기</h2>
-  <p>둘 중 쓰고 있는 것 하나면 돼요. CapCut PC 버전만 같이 깔아 두세요.</p>
-  <details><summary>Claude Code로 할래요</summary>
-    <ul>
-      <li>Claude 데스크톱 앱에서 <b>Code</b> 탭을 열어요.</li>
-      <li>Settings &gt; This computer &gt; System(없으면 Capabilities)에서 <b>Enable computer use</b>를 켜요.</li>
-      <li>Pro·Max·Ultra 요금제, macOS 14 이상 또는 Windows에서 돼요. Team·Enterprise는 안 돼요.</li>
-    </ul>
-  </details>
-  <details><summary>GPT Astra로 할래요</summary>
-    <ul>
-      <li>ChatGPT 데스크톱 앱에서 <b>Work</b> 또는 <b>Codex</b>를 열고 모델은 <b>GPT-6.2 Astra</b>를 골라요.</li>
-      <li>Settings &gt; Computer use &gt; <b>Any App</b>을 설치하거나 켜요.</li>
-      <li>Plus·Pro·Business 요금제, Mac 또는 Windows에서 돼요. Enterprise·Edu는 관리자가 켜야 하고, 지역에 따라 컴퓨터 사용이 안 보일 수 있어요.</li>
-    </ul>
-  </details>
-  <p class="note">Mac은 둘 다 손쉬운 사용과 화면 기록 권한을 허용해야 해요. 제가 직접 해본 건 Claude Code이고, GPT Astra는 공식 문서를 보고 정리했어요.</p>
+  <h2>필요한 것</h2>
+  <ol>
+    <li><b>아기 사진·영상을 PC에서 열 수 있게</b>
+      <ul>
+        <li>쓰는 드라이브가 있으면 PC에서 로그인만 해 두기 (구글 포토, 네이버 MYBOX, iCloud 등)</li>
+        <li>없으면 휴대폰 연결이나 USB로 PC 폴더에 옮겨 두기</li>
+      </ul>
+    </li>
+    <li><b>Claude Code 또는 ChatGPT Work 모드</b> · 월 20달러 플랜이면 충분해요</li>
+    <li><b>CapCut PC 버전</b> · 처음 가입하면 7일 무료 체험이 있어요</li>
+  </ol>
+  <p class="note">AI 앱 설정에서 '컴퓨터 사용'을 켜 두세요. Mac은 손쉬운 사용·화면 기록 권한도 허용해야 해요.</p>
 </section>
 
 <section>
@@ -121,16 +116,6 @@ ul,ol{padding-left:22px;margin:6px 0}
       <li>두 서비스 모두 피드백이나 안전 관련 예외가 있어요. 비밀번호는 채팅에 쓰지 말고 직접 입력해요.</li>
     </ul>
   </details>
-</section>
-
-<section>
-  <h2>주차 계산기</h2>
-  <p>클립을 바꾸면 날짜 자막도 같이 바꿔야 해요. 태어난 날부터 7일간이 1주차예요.</p>
-  <div class="form">
-    <label>아기 생일<input id="calcBirth" type="date"></label>
-    <label>촬영한 날<input id="shot" type="date"></label>
-  </div>
-  <output id="week" aria-live="polite">날짜 두 개를 넣어 주세요.</output>
 </section>
 
 <section class="check">
@@ -174,6 +159,7 @@ const prompt = () => `돌잔치(${val('party', '돌잔치 날짜')})에서 TV로
 - 16:9 가로. 세로 영상 양옆은 같은 영상을 흐리게
 - 날짜 자막: YYYY.MM.DD (N주차). 생일부터 7일간이 1주차
 - 장면 자막: 아기가 손님에게 말하듯 한 줄
+- 아기와 가족 말고 다른 사람 얼굴은 블러
 
 [확인은 한 번]
 편집 전에 장면 썸네일, 날짜, 자막을 번호 붙인 표 하나로 보여주고 기다려. 꼭 넣을 사건과 모르는 장면, 우리 집 말투도 이때 한꺼번에 물어봐.
@@ -193,25 +179,15 @@ const copier = (btn, src, label) => $(btn).onclick = async () => {
 };
 copier('copy', 'prompt', '긴 요청문 복사');
 copier('copyShort', 'short', '4줄 복사');
-['birth', 'party', 'place', 'len'].forEach(id => $(id).addEventListener('input', () => {
-  if (id === 'birth') { $('calcBirth').value = $('birth').value; calc(); }
-  draw();
-}));
-function calc() {
-  const a = $('calcBirth').value, b = $('shot').value;
-  if (!a || !b) { $('week').textContent = '날짜 두 개를 넣어 주세요.'; return; }
-  const n = Math.round((Date.parse(b) - Date.parse(a)) / 864e5);
-  $('week').textContent = n < 0 ? '촬영한 날이 생일보다 빨라요.' : `${b.replaceAll('-', '.')} (${Math.floor(n / 7) + 1}주차)`;
-}
-['calcBirth', 'shot'].forEach(id => $(id).addEventListener('input', calc));
-const CHECKS = ['바꾼 클립마다 날짜 자막이 촬영일과 같다', '주차를 다시 계산했다', '연회장 맨 뒷자리에서 자막이 읽힌다', '글자가 아기 얼굴을 가리지 않는다',
-  '다른 집 아이·손님 얼굴이 나와도 되는지 확인했다', '배경음악의 사용 범위를 확인했다', 'USB와 휴대폰 두 군데에 파일을 넣었다', '연회장 TV에서 소리까지 끝까지 틀어 봤다'];
+['birth', 'party', 'place', 'len'].forEach(id => $(id).addEventListener('input', draw));
+const CHECKS = ['연회장 맨 뒷자리에서 자막이 읽힌다', '글자가 아기 얼굴을 가리지 않는다', '아기와 가족 말고 다른 사람 얼굴은 블러 처리를 요청했다',
+  'USB와 휴대폰 두 군데에 파일을 넣었다', '연회장 TV에서 소리까지 끝까지 틀어 봤다'];
 let saved = [];
-try { saved = JSON.parse(localStorage.getItem('dolChecks') || '[]'); } catch (e) {}
+try { saved = JSON.parse(localStorage.getItem('dolChecks2') || '[]'); } catch (e) {}
 CHECKS.forEach((text, i) => {
   const l = document.createElement('label'), c = document.createElement('input');
   c.type = 'checkbox'; c.checked = !!saved[i];
-  c.onchange = () => { saved[i] = c.checked; try { localStorage.setItem('dolChecks', JSON.stringify(saved)); } catch (e) {} };
+  c.onchange = () => { saved[i] = c.checked; try { localStorage.setItem('dolChecks2', JSON.stringify(saved)); } catch (e) {} };
   l.append(c, text); $('checks').append(l);
 });
 draw();
